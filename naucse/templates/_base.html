@@ -37,10 +37,10 @@
                 <li><a href="{{ url_for('runs') }}" class="menu-link"><h2>الدورات</h2></a></li>
             </ul>
         </nav>
-
-        {% block content %}
-        {% endblock %}
-
+        <main style="min-height: calc(100vh - 280px);">
+            {% block content %}
+            {% endblock %}
+        </main>
         <script type="text/javascript" src="{{ url_for('static', filename='js/solutions.js') }}"></script>
 
         <div class="footer container">
